@@ -1,0 +1,1 @@
+{"description":"Writes one funny elevator line to /output/entry.txt","license":"MIT","main":"main.ts","name":"what-the-elevator-would-say","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
